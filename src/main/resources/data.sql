@@ -17,7 +17,7 @@ INSERT INTO orders (id, order_number, customer_id, status, discount_percent, pla
   (4,  'ORD-1004', 1, 'PENDING',   NULL, '2026-06-01', NULL),
   (5,  'ORD-1005', 5, 'DELIVERED', 10,   '2026-05-11', '2026-05-16'),
   (6,  'ORD-1006', 6, 'CANCELLED', NULL, '2026-03-28', NULL),
-  (7,  'ORD-1007', 2, 'DELIVERED', NULL, '2026-05-25', NULL),
+  (7,  'ORD-1007', 2, 'DELIVERED', NULL, '2026-05-25', '2026-05-29'),
   (8,  'ORD-1008', 7, 'PENDING',   NULL, '2026-06-08', NULL),
   (9,  'ORD-1009', 8, 'SHIPPED',   NULL, '2026-06-03', NULL),
   (10, 'ORD-1010', 3, 'DELIVERED', 15,   '2026-04-02', '2026-04-07'),
@@ -41,8 +41,7 @@ INSERT INTO order_items (id, order_id, product_name, unit_price, quantity) VALUE
   (14, 10, '4K Monitor 27"',             320.00,  2),
   (15, 11, 'Laptop Sleeve 14"',           29.90,  1),
   (16, 11, 'Wireless Charger',            35.00,  1),
-  (17, 12, 'HDMI Cable 2m',               12.50,  2),
-  (18, 3,  'Ergonomic Office Chair',     289.00,  1);
+  (17, 12, 'HDMI Cable 2m',               12.50,  2);
 
 INSERT INTO order_notes (id, order_id, author, body, created_at) VALUES
   (1, 2, 'Dana (support)', 'Customer called asking for an ETA. Carrier tracking says Friday.', '2026-05-21 10:15:00'),

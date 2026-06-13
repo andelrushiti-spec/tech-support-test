@@ -15,5 +15,9 @@ frontend/node_modules/
 .vscode/
 .DS_Store
 
+# Local run artifacts
+run.log
+.tmp/
+
 # Interviewer-only material — keep this OUT of the public repository
 INTERVIEWER_GUIDE.md

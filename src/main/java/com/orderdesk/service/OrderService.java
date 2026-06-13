@@ -29,7 +29,7 @@ public class OrderService {
     public BigDecimal calculateTotal(Order order) {
         BigDecimal total = calculateSubtotal(order);
         if (order.getDiscountPercent() != null && order.getDiscountPercent() > 0) {
-            total = total.multiply(BigDecimal.valueOf(order.getDiscountPercent()))
+            total = total.multiply(BigDecimal.valueOf(100 - order.getDiscountPercent()))
                     .divide(BigDecimal.valueOf(100), 2, RoundingMode.HALF_UP);
         }
         return total;
@@ -57,7 +57,7 @@ public class OrderService {
                 .toList();
 
         String deliveredOn = null;
-        if (order.getStatus() == OrderStatus.DELIVERED) {
+        if (order.getDeliveredOn() != null) {
             deliveredOn = order.getDeliveredOn().format(DATE_FORMAT);
         }
 
